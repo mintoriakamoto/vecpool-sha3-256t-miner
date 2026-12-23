@@ -1,3 +1,5 @@
 vecpool-cpu-miner
 *.o
 *.d
+__pycache__/
+*.pyc
